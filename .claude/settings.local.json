@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip show *)",
+      "Bash(python *)",
+      "Bash(git --version)",
+      "Bash(ssh-keygen -t rsa -b 4096 -C \"ypp1529033480@gmail.com\" -f ~/.ssh/id_rsa -N \"\" -q)",
+      "Bash(mkdir -p ~/.ssh)",
+      "Bash(chmod 700 ~/.ssh)",
+      "Bash(ssh *)",
+      "Bash(chmod 600 ~/.ssh/id_rsa)",
+      "Bash(chmod 644 ~/.ssh/config)",
+      "Bash(ssh-keyscan *)",
+      "Bash(chmod 644 ~/.ssh/known_hosts)",
+      "Bash(python3 -c \"import os; os.chmod\\('~/.ssh/id_rsa', 0o600\\)\")",
+      "Bash(cmd *)",
+      "Bash(python3 *)",
+      "Bash(powershell *)",
+      "Bash(ssh-keygen *)",
+      "Bash(git config *)",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(git add *)"
+    ]
+  }
+}

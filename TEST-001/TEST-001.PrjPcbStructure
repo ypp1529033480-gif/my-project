@@ -1,0 +1,5 @@
+Record=TopLevelDocument|FileName=MCU.schdoc|SheetNumber=4
+Record=NoMainPathDocument|SourceDocument=MCU.schdoc|FileName=OTHER.schdoc|SheetNumber=5
+Record=NoMainPathDocument|SourceDocument=MCU.schdoc|FileName=POWER1.schdoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=MCU.schdoc|FileName=POWER2.schdoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=MCU.schdoc|FileName=POWER3.schdoc|SheetNumber=1
